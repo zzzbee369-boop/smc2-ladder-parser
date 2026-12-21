@@ -1,0 +1,35 @@
+# 忽略 Omron 工程文件（含客户项目数据，切勿上传）
+*.smc2
+*.smc
+*.prx
+*.cxp
+*.bak
+
+# 忽略解析输出（可能含工程逻辑与网络地址）
+解析输出/
+Output/
+out/
+*.report.md
+Variables_Sysmac.csv
+Codigo_Fuente_Completo.txt
+Estructuras_Datos.txt
+Mapa_IO_Hardware.txt
+Mapa_IO_Hardware.csv
+Estructura_POUs.txt
+Conexiones_FB.txt
+Configuracion_PLC.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
